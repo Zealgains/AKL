@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-11-28T02:09:49.262102",
-  "total_entries": 9366,
+  "exported_at": "2026-11-28T21:18:52.974640",
+  "total_entries": 9367,
   "entries": [
     {
       "id": 2,
@@ -6641,6 +6641,21 @@
           "filename": "7_words_20260912_202641.png"
         }
       ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11773,
+      "username": "A Kangaroo",
+      "category": "Breaking General Rules",
+      "date_added": "2026-11-28",
+      "timestamp_added": "2026-11-28 21:13:50",
+      "added_by": "209956201377562624",
+      "reason": "alt of Kangaroo AI scouting worlds to continue showing up after being put on AKL",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
