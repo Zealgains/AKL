@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-11-30T18:34:00.290584",
-  "total_entries": 9369,
+  "exported_at": "2026-12-01T01:39:23.833499",
+  "total_entries": 9370,
   "entries": [
     {
       "id": 2,
@@ -975,6 +975,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "Attacking cc and ranks.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11776,
+      "username": "Chad Dad",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-01",
+      "timestamp_added": "2026-12-01 01:34:20",
+      "added_by": "209956201377562624",
+      "reason": "Went off to kill ghosts, explained to him the rules, then he said \"i just want to kill ghosts\" and rushed his teams ava to grief players",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
