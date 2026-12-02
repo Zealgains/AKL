@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-01T19:20:50.404437",
-  "total_entries": 9403,
+  "exported_at": "2026-12-02T00:57:20.263314",
+  "total_entries": 9404,
   "entries": [
     {
       "id": 2,
@@ -33193,6 +33193,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11810,
+      "username": "SN1P3DUR2H",
+      "category": "Lurking / Zeal Inactivity",
+      "date_added": "2026-12-02",
+      "timestamp_added": "2026-12-02 00:52:17",
+      "added_by": "412117490424872971",
+      "reason": "Not 500 total lurking in chat",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/sn1p3dur2h/sn1p3dur2h_20261202_005217.png",
+          "uploaded_by": "412117490424872971",
+          "uploaded_at": "2026-12-02 00:52:17",
+          "filename": "sn1p3dur2h_20261202_005217.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
