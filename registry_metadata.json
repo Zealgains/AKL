@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-04T05:14:05.664505",
-  "total_entries": 9468,
+  "exported_at": "2026-12-04T23:26:36.955488",
+  "total_entries": 9469,
   "entries": [
     {
       "id": 2,
@@ -14784,6 +14784,21 @@
       "removed_at": "2026-07-28 20:38:22",
       "removed_by": "209956201377562624",
       "status": "REMOVED"
+    },
+    {
+      "id": 11875,
+      "username": "sackillu22",
+      "category": "Disrespecting Ranks",
+      "date_added": "2026-12-04",
+      "timestamp_added": "2026-12-04 23:21:34",
+      "added_by": "209956201377562624",
+      "reason": "Refused to join fc then started killing ghosts after flaming ranks",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
     },
     {
       "id": 874,
