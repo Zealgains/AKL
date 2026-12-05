@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-05T15:51:16.609189",
-  "total_entries": 9532,
+  "exported_at": "2026-12-05T21:10:23.069398",
+  "total_entries": 9533,
   "entries": [
     {
       "id": 2,
@@ -3085,6 +3085,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "attacking cc members, being aggressive, sent to 320 to be slaughtered",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11939,
+      "username": "masterrev101",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-05",
+      "timestamp_added": "2026-12-05 21:05:19",
+      "added_by": "412117490424872971",
+      "reason": "Killing fraggers and taking their souls",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
