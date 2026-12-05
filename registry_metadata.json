@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-04T23:26:36.955488",
-  "total_entries": 9469,
+  "exported_at": "2026-12-05T04:12:32.384141",
+  "total_entries": 9470,
   "entries": [
     {
       "id": 2,
@@ -29013,6 +29013,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11876,
+      "username": "Pk Crafty",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-05",
+      "timestamp_added": "2026-12-05 04:07:29",
+      "added_by": "209956201377562624",
+      "reason": "Leak account for \"the crusader\" clan - Found in clan with rank after entire clan has been banned with us for a while, and crash regularly.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/pk_crafty/pk_crafty_20261205_040729.png",
+          "uploaded_by": "209956201377562624",
+          "uploaded_at": "2026-12-05 04:07:29",
+          "filename": "pk_crafty_20261205_040729.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
