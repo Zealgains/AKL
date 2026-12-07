@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-07T18:26:27.198380",
-  "total_entries": 9581,
+  "exported_at": "2026-12-07T23:59:10.745440",
+  "total_entries": 9582,
   "entries": [
     {
       "id": 2,
@@ -24581,6 +24581,21 @@
           "filename": "donesstee_20260707_204834.png"
         }
       ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11988,
+      "username": "Dopehazlit",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-07",
+      "timestamp_added": "2026-12-07 23:54:07",
+      "added_by": "412117490424872971",
+      "reason": "Leaking to zealgainss from f2p world",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
