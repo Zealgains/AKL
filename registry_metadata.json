@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-07T16:52:56.135278",
-  "total_entries": 9556,
+  "exported_at": "2026-12-07T17:52:13.119316",
+  "total_entries": 9557,
   "entries": [
     {
       "id": 2,
@@ -6761,6 +6761,34 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11963,
+      "username": "BausLilMooMs",
+      "category": "Breaking General Rules",
+      "date_added": "2026-12-07",
+      "timestamp_added": "2026-12-07 17:47:09",
+      "added_by": "209956201377562624",
+      "reason": "Fragging without calls after warnings",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/bauslilmooms/bauslilmooms_20261207_174818.png",
+          "uploaded_by": "209956201377562624",
+          "uploaded_at": "2026-12-07 17:48:21",
+          "filename": "bauslilmooms_20261207_174818.png"
+        },
+        {
+          "path": "evidence/bauslilmooms/bauslilmooms_20261207_174843.png",
+          "uploaded_by": "209956201377562624",
+          "uploaded_at": "2026-12-07 17:48:46",
+          "filename": "bauslilmooms_20261207_174843.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
