@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-07T23:59:10.745440",
-  "total_entries": 9582,
+  "exported_at": "2026-12-09T23:26:05.517916",
+  "total_entries": 9587,
   "entries": [
     {
       "id": 2,
@@ -24586,6 +24586,21 @@
       "status": "ACTIVE"
     },
     {
+      "id": 11990,
+      "username": "Doos Eieren",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-09",
+      "timestamp_added": "2026-12-09 23:21:11",
+      "added_by": "412117490424872971",
+      "reason": "Alone NL alt leak",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
       "id": 11988,
       "username": "Dopehazlit",
       "category": "Leak Accounts",
@@ -29203,6 +29218,21 @@
       "status": "ACTIVE"
     },
     {
+      "id": 11989,
+      "username": "Privaat",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-09",
+      "timestamp_added": "2026-12-09 23:21:01",
+      "added_by": "412117490424872971",
+      "reason": "Alone\u00a0NL alt leak",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
       "id": 6723,
       "username": "ProfessorJhn",
       "category": "Leak Accounts",
@@ -29255,6 +29285,21 @@
       "timestamp_added": "2026-06-29 16:41:20",
       "added_by": "412117490424872971",
       "reason": "In Zezima CC while Honestly Nvm is crashing",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11991,
+      "username": "PureHarDance",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-09",
+      "timestamp_added": "2026-12-09 23:21:20",
+      "added_by": "412117490424872971",
+      "reason": "Alone NL alt leak",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
@@ -31331,6 +31376,21 @@
       "timestamp_added": "2026-06-29 17:59:41",
       "added_by": "412117490424872971",
       "reason": "in Zezima CC while Honestly Nvm is Crashing",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11992,
+      "username": "Toosh",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-09",
+      "timestamp_added": "2026-12-09 23:21:42",
+      "added_by": "412117490424872971",
+      "reason": "potential leak for femi/alone nl",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
@@ -97678,6 +97738,21 @@
       "category": "The Crusader Clan - davilex and wolfondleit",
       "date_added": "2026-11-18",
       "timestamp_added": "2026-11-18 23:53:11",
+      "added_by": "412117490424872971",
+      "reason": "in The Crusader Clan with Davilex",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11993,
+      "username": "Alone NL",
+      "category": "The Crusader Clan - davilex and wolfondleit",
+      "date_added": "2026-11-18",
+      "timestamp_added": "2026-12-09 23:21:59",
       "added_by": "412117490424872971",
       "reason": "in The Crusader Clan with Davilex",
       "is_dupe": false,
