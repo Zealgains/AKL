@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-10T03:35:20.426811",
-  "total_entries": 9587,
+  "exported_at": "2026-12-10T08:28:45.016911",
+  "total_entries": 9588,
   "entries": [
     {
       "id": 2,
@@ -101085,6 +101085,21 @@
       "timestamp_added": "2026-11-08 22:28:25",
       "added_by": null,
       "reason": "Category Placeholder",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 11994,
+      "username": "femboy craft",
+      "category": "Trolling Ranks / Harrassment",
+      "date_added": "2026-12-10",
+      "timestamp_added": "2026-12-10 08:23:41",
+      "added_by": "209956201377562624",
+      "reason": "Yet an other retard trolling in ge",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
