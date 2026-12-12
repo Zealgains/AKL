@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-12T21:27:04.816881",
-  "total_entries": 9623,
+  "exported_at": "2026-12-12T21:36:04.746380",
+  "total_entries": 9624,
   "entries": [
     {
       "id": 2,
@@ -7163,6 +7163,21 @@
       "timestamp_added": "2026-11-28 21:13:50",
       "added_by": "209956201377562624",
       "reason": "alt of Kangaroo AI scouting worlds to continue showing up after being put on AKL",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12030,
+      "username": "Addz",
+      "category": "Breaking General Rules",
+      "date_added": "2026-12-12",
+      "timestamp_added": "2026-12-12 21:30:57",
+      "added_by": "209956201377562624",
+      "reason": "Fragging without calling, pking cc, running around like a bot",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
