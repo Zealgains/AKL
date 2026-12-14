@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-13T22:31:33.722079",
-  "total_entries": 9625,
+  "exported_at": "2026-12-14T09:28:32.945188",
+  "total_entries": 9626,
   "entries": [
     {
       "id": 2,
@@ -7274,6 +7274,28 @@
           "uploaded_by": "209956201377562624",
           "uploaded_at": "2026-12-07 17:48:46",
           "filename": "bauslilmooms_20261207_174843.png"
+        }
+      ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12032,
+      "username": "BausLilMooNs",
+      "category": "Breaking General Rules",
+      "date_added": "2026-12-14",
+      "timestamp_added": "2026-12-14 09:23:25",
+      "added_by": "265288179052052480",
+      "reason": "alt of  BausLilMooMs breaking rules",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/bauslilmoons/bauslilmoons_20261214_092348.png",
+          "uploaded_by": "265288179052052480",
+          "uploaded_at": "2026-12-14 09:23:52",
+          "filename": "bauslilmoons_20261214_092348.png"
         }
       ],
       "removed_at": null,
