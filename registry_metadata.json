@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-14T09:28:32.945188",
-  "total_entries": 9626,
+  "exported_at": "2026-12-14T20:09:59.990631",
+  "total_entries": 9628,
   "entries": [
     {
       "id": 2,
@@ -400,6 +400,28 @@
       "status": "ACTIVE"
     },
     {
+      "id": 12033,
+      "username": "actsippa",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-14",
+      "timestamp_added": "2026-12-14 20:04:51",
+      "added_by": "265288179052052480",
+      "reason": "killing fc members",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/actsippa/actsippa_20261214_200524.jpg",
+          "uploaded_by": "265288179052052480",
+          "uploaded_at": "2026-12-14 20:05:30",
+          "filename": "actsippa_20261214_200524.jpg"
+        }
+      ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
       "id": 19,
       "username": "addie daddie",
       "category": "Attacking cc Members",
@@ -730,6 +752,21 @@
           "filename": "bambamhoo_20260627_153357.png"
         }
       ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12034,
+      "username": "bauslilmoon",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-14",
+      "timestamp_added": "2026-12-14 20:05:58",
+      "added_by": "265288179052052480",
+      "reason": "bauslilmoons alt",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
