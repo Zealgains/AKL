@@ -336,3 +336,4 @@ In Bred, (Added: 2026-07-10), <-- reason: Part of Skysworn, (Rm: 2026-11-29) <--
 320 Macgee, (Added: 2026-12-01), <-- reason: In w 320 chat channel, (Rm: 2026-12-01) <-- removal reason: Incorrect name. W320 Macgee already added to AKL
 Toosh, (Added: 2026-12-09), <-- reason: potential leak for femi/alone nl, (Rm: 2026-12-10) <-- removal reason: One chance as he explained he hopped in and out of FC by mistake while at work (as a fireman 24h shifts), Keep an eye on him anyway
 Pbeni, (Added: 2026-12-11), <-- reason: crashing with w 320, (Rm: 2026-12-12) <-- removal reason: appealed in ticket
+BausLilMooNs, (Added: 2026-12-14), <-- reason: alt of  BausLilMooMs breaking rules [Proof: evidence/bauslilmoons/bauslilmoons_20261214_092348.png], (Rm: 2026-12-15) <-- removal reason: appealed in ticket
