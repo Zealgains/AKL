@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-15T05:12:13.863593",
-  "total_entries": 9629,
+  "exported_at": "2026-12-15T22:47:48.468816",
+  "total_entries": 9630,
   "entries": [
     {
       "id": 2,
@@ -1953,6 +1953,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "No reason provided.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12036,
+      "username": "GlizyGrabber",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-15",
+      "timestamp_added": "2026-12-15 22:42:40",
+      "added_by": "412117490424872971",
+      "reason": "Attacking cc and crashing games",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
