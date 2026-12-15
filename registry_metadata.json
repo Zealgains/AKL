@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-14T20:09:59.990631",
-  "total_entries": 9628,
+  "exported_at": "2026-12-15T04:41:20.409843",
+  "total_entries": 9629,
   "entries": [
     {
       "id": 2,
@@ -766,6 +766,21 @@
       "reason": "bauslilmoons alt",
       "is_dupe": false,
       "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12035,
+      "username": "BausMoons",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-15",
+      "timestamp_added": "2026-12-15 04:36:12",
+      "added_by": "412117490424872971",
+      "reason": "Fragging without calls after warnings",
+      "is_dupe": false,
+      "alt_of": "BausLilMoons",
       "evidence": [],
       "removed_at": null,
       "removed_by": null,
