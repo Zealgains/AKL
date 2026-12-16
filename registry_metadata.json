@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-15T22:47:48.468816",
-  "total_entries": 9630,
+  "exported_at": "2026-12-16T02:37:29.637458",
+  "total_entries": 9631,
   "entries": [
     {
       "id": 2,
@@ -7297,6 +7297,21 @@
       "timestamp_added": "2026-10-23 17:20:41",
       "added_by": "1244046251012391053",
       "reason": "wont join cc when asked multiple times, just says its a mini game and not that serious.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12037,
+      "username": "Anyruns",
+      "category": "Breaking General Rules",
+      "date_added": "2026-12-16",
+      "timestamp_added": "2026-12-16 02:32:21",
+      "added_by": "209956201377562624",
+      "reason": "DO NOT UNBAN - fragging without calling - flaming both owners",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
