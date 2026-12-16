@@ -1728,6 +1728,7 @@ Zg Victims, (Added: Unknown Date), <-- reason: No reason provided.,
 
 --Category(Leak Accounts)start--,
 01 f2p pk, (Added: 2026-06-29), <-- reason: f2p w.o sw stats checking fc right after we go pvt cuz dealing with crashers,
+0dd Evennn, (Added: 2026-12-16), <-- reason: potential spy for zgs,
 0x00, (Added: 2026-05-14), <-- reason: leak account for w 320,
 12to6elbow, (Added: 2026-06-29), <-- reason: In Zezima CC while Honestly Nvm is crashing,
 13000000, (Added: 2026-06-29), <-- reason: in Zezima cc while Honestly Nvm is crashing,
