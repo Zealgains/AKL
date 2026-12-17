@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-16T15:51:40.785631",
-  "total_entries": 9811,
+  "exported_at": "2026-12-17T16:57:07.553529",
+  "total_entries": 9812,
   "entries": [
     {
       "id": 2,
@@ -24126,6 +24126,21 @@
       "removed_at": "2026-11-24 20:10:00",
       "removed_by": "412117490424872971",
       "status": "REMOVED"
+    },
+    {
+      "id": 12218,
+      "username": "bee bite",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-17",
+      "timestamp_added": "2026-12-17 16:51:58",
+      "added_by": "1244046251012391053",
+      "reason": "leak account/dickhead",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
     },
     {
       "id": 6794,
