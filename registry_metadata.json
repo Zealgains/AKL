@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-18T21:25:10.938113",
-  "total_entries": 10202,
+  "exported_at": "2026-12-18T22:48:17.932762",
+  "total_entries": 10203,
   "entries": [
     {
       "id": 2,
@@ -8441,6 +8441,21 @@
       "timestamp_added": "2026-07-24 00:59:40",
       "added_by": "1244046251012391053",
       "reason": "disregarding rules/ not joining fc/ stupid",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12609,
+      "username": "OneFunnyguy",
+      "category": "Breaking General Rules",
+      "date_added": "2026-12-18",
+      "timestamp_added": "2026-12-18 22:43:10",
+      "added_by": "209956201377562624",
+      "reason": "fragging without calling, running around and going to ava early - not responding to anyone, Bhen Chod",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
