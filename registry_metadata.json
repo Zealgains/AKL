@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-17T16:57:07.553529",
-  "total_entries": 9812,
+  "exported_at": "2026-12-18T03:11:03.062061",
+  "total_entries": 9813,
   "entries": [
     {
       "id": 2,
@@ -2748,6 +2748,21 @@
       "timestamp_added": "2026-10-17 12:28:32",
       "added_by": "1244046251012391053",
       "reason": "attk cc",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12219,
+      "username": "itzsospookie",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-18",
+      "timestamp_added": "2026-12-18 03:05:54",
+      "added_by": "209956201377562624",
+      "reason": "Crasher - toxic piece of shit",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
