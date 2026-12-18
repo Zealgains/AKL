@@ -124,6 +124,7 @@ Glowing blue, (Added: 2026-07-14), <-- reason: Capped grave early + attacked unp
 go in dry, (Added: 2026-07-08), <-- reason: suspected crasher,
 goofy slappr, (Added: Unknown Date), <-- reason: attacking cc.,
 GOONB4NOON, (Added: 2026-12-11), <-- reason: crashing w/ w320,
+Got Tht Fire, (Added: 2026-12-18), <-- reason: crashing w/ itzsospookie,
 Greznos, (Added: Unknown Date), <-- reason: attacking cc.,
 GrindinAlone, (Added: 2026-08-18), <-- reason: attacking fc, general rule breaking, unresponsive,
 grxef ferox, (Added: Unknown Date), <-- reason: No reason provided.,
