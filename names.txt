@@ -344,7 +344,6 @@ WolfWithBow, (Added: 2026-05-15), <-- reason: Fraggin w.o calling, ignoring rank
 wont go grey, (Added: Unknown Date), <-- reason: No reason provided.,
 wozz, (Added: 2026-12-01), <-- reason: 320 craher,
 XAVAL, (Added: 2026-11-11), <-- reason: Joined game, followed taxi, then started to barrage enemy taxi - intentional troll - do not remove,
-xJWlLx, (Added: 2026-12-18), <-- reason: Troll, attacking fc [Proof: evidence/xjwllx/xjwllx_20261218_210443.png],
 Y18, (Added: 2026-12-11), <-- reason: crashing w/ w320,
 YAAMA, (Added: 2026-12-11), <-- reason: crashing w/ w320,
 Yak package, (Added: 2026-09-23), <-- reason: Griefing as a wd,
