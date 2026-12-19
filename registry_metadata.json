@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-19T14:58:45.174597",
-  "total_entries": 10204,
+  "exported_at": "2026-12-19T19:30:32.126460",
+  "total_entries": 10205,
   "entries": [
     {
       "id": 2,
@@ -6095,6 +6095,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12611,
+      "username": "B A T C H",
+      "category": "Bot or Gold Farmer",
+      "date_added": "2026-12-19",
+      "timestamp_added": "2026-12-19 19:25:24",
+      "added_by": "209956201377562624",
+      "reason": "Suspect pakistani gold farmer on his account in matches. do not unban without appeal.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/b_a_t_c_h/b_a_t_c_h_20261219_192540.png",
+          "uploaded_by": "209956201377562624",
+          "uploaded_at": "2026-12-19 19:25:42",
+          "filename": "b_a_t_c_h_20261219_192540.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
