@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-19T03:03:16.185991",
+  "exported_at": "2026-12-19T14:41:52.258644",
   "total_entries": 10203,
   "entries": [
     {
@@ -68162,9 +68162,9 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
-      "removed_at": null,
-      "removed_by": null,
-      "status": "ACTIVE"
+      "removed_at": "2026-12-19 14:36:45",
+      "removed_by": "412117490424872971",
+      "status": "REMOVED"
     },
     {
       "id": 3246,
