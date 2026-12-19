@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-19T19:30:32.126460",
-  "total_entries": 10205,
+  "exported_at": "2026-12-19T20:00:12.706041",
+  "total_entries": 10206,
   "entries": [
     {
       "id": 2,
@@ -6720,6 +6720,21 @@
       "timestamp_added": "2026-07-25 01:20:42",
       "added_by": "412117490424872971",
       "reason": "ran off to frag without calling with very low botlike stats",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12612,
+      "username": "KONJO BOMAMA",
+      "category": "Bot or Gold Farmer",
+      "date_added": "2026-12-19",
+      "timestamp_added": "2026-12-19 19:55:04",
+      "added_by": "209956201377562624",
+      "reason": "Gold farmer - killing fc",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
