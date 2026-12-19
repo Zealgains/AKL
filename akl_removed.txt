@@ -339,3 +339,4 @@ Pbeni, (Added: 2026-12-11), <-- reason: crashing with w 320, (Rm: 2026-12-12) <-
 BausLilMooNs, (Added: 2026-12-14), <-- reason: alt of  BausLilMooMs breaking rules [Proof: evidence/bauslilmoons/bauslilmoons_20261214_092348.png], (Rm: 2026-12-15) <-- removal reason: appealed in ticket
 BausMoons, (Added: 2026-12-15), <-- reason: Fragging without calls after warnings [Alt of: BausLilMoons], (Rm: 2026-12-15) <-- removal reason: appealed in ticket
 BausLilMooMs, (Added: 2026-12-07), <-- reason: Fragging without calls after warnings [Proof: evidence/bauslilmooms/bauslilmooms_20261207_174843.png], (Rm: 2026-12-15) <-- removal reason: appealed in ticket
+xJWlLx, (Added: 2026-12-18), <-- reason: Troll, attacking fc [Proof: evidence/xjwllx/xjwllx_20261218_210443.png], (Rm: 2026-12-19) <-- removal reason: started playing by the rules
