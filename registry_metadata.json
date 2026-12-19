@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-19T14:41:52.258644",
-  "total_entries": 10203,
+  "exported_at": "2026-12-19T14:58:45.174597",
+  "total_entries": 10204,
   "entries": [
     {
       "id": 2,
@@ -884,6 +884,21 @@
       "timestamp_added": "2026-07-28 10:11:30",
       "added_by": "248898439474184192",
       "reason": "Alt account of LaChimba70, attacking anti",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12610,
+      "username": "Black Pest",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-19",
+      "timestamp_added": "2026-12-19 14:53:37",
+      "added_by": "1244046251012391053",
+      "reason": "Attacking and killing fraggers",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
