@@ -341,3 +341,4 @@ BausMoons, (Added: 2026-12-15), <-- reason: Fragging without calls after warning
 BausLilMooMs, (Added: 2026-12-07), <-- reason: Fragging without calls after warnings [Proof: evidence/bauslilmooms/bauslilmooms_20261207_174843.png], (Rm: 2026-12-15) <-- removal reason: appealed in ticket
 xJWlLx, (Added: 2026-12-18), <-- reason: Troll, attacking fc [Proof: evidence/xjwllx/xjwllx_20261218_210443.png], (Rm: 2026-12-19) <-- removal reason: started playing by the rules
 D4545, (Added: 2026-03-10), <-- reason: removed from banlist, (Rm: 2026-12-19) <-- removal reason: No history of why they were banned
+FourtyAttack, (Added: 2026-05-20), <-- reason: First disrespecting ranks yesterday 'Not understanding rules then trying to follow them is griefing got it' about us banning a griefer. Then today he goes calling people gay virgins in fc. [Proof: evidence/fourtyattack/fourtyattack_20260520_135202.png], (Rm: 2026-12-20) <-- removal reason: Final chance
