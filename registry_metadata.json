@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-20T04:15:19.093801",
-  "total_entries": 10232,
+  "exported_at": "2026-12-20T19:24:06.672460",
+  "total_entries": 10234,
   "entries": [
     {
       "id": 2,
@@ -15516,6 +15516,21 @@
       "timestamp_added": "2026-10-18 17:35:46",
       "added_by": "209956201377562624",
       "reason": "Disrespecting literally everyone who talked to him about his attitude",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12639,
+      "username": "NickFunds",
+      "category": "Disrespecting Ranks",
+      "date_added": "2026-12-20",
+      "timestamp_added": "2026-12-20 19:18:58",
+      "added_by": "209956201377562624",
+      "reason": "DO NOT REMOVE - disrespectful to all ranks and members, threatening to crash with main",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
@@ -110809,6 +110824,21 @@
       "timestamp_added": "2026-09-12 09:21:56",
       "added_by": "1244046251012391053",
       "reason": "griefing",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12640,
+      "username": "67\u00a0Bill",
+      "category": "Trolling in FC",
+      "date_added": "2026-12-20",
+      "timestamp_added": "2026-12-20 19:20:05",
+      "added_by": "209956201377562624",
+      "reason": "Logged in, called everyone virgins, and left",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
