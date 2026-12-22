@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-21T18:31:17.962966",
-  "total_entries": 10235,
+  "exported_at": "2026-12-22T21:56:13.294546",
+  "total_entries": 10236,
   "entries": [
     {
       "id": 2,
@@ -33090,6 +33090,21 @@
       "timestamp_added": "2026-10-04 16:07:49",
       "added_by": "412117490424872971",
       "reason": "leaking worlds",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12642,
+      "username": "You a Gooner",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-22",
+      "timestamp_added": "2026-12-22 21:51:05",
+      "added_by": "412117490424872971",
+      "reason": "joined chat on world 320 and left without responding",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
