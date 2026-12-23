@@ -477,7 +477,6 @@ deadgamelmao, (Added: 2026-03-25), <-- reason: crashing after kick [Proof: evide
 donth8myhelm, (Added: 2026-07-18), <-- reason: Not reading fc name, not joining discord, running out without calling frags, capturing gy too early, dumb as a rock,
 GamerMuslim7, (Added: 2026-07-31), <-- reason: Dumped without calling. Multiple warnings over the course of 12 hours.,
 gay a yn, (Added: 2026-10-06), <-- reason: flaming people in friendchat with rsn,
-GoldScorpio, (Added: 2026-07-08), <-- reason: PM on,
 Gray Peahat, (Added: 2026-06-14), <-- reason: griefing games w/ davilex,
 h0td, (Added: 2026-10-04), <-- reason: stepped for taxi logged then rejoined fc and teled and wouldnt respond when asked.,
 HamSmackerr, (Added: 2026-07-09), <-- reason: sharing bot world in fc. Trading Jason after they offered 50m for a leak. Ignoring questions from ranks in fc following this.,
