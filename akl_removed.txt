@@ -344,3 +344,4 @@ D4545, (Added: 2026-03-10), <-- reason: removed from banlist, (Rm: 2026-12-19) <
 FourtyAttack, (Added: 2026-05-20), <-- reason: First disrespecting ranks yesterday 'Not understanding rules then trying to follow them is griefing got it' about us banning a griefer. Then today he goes calling people gay virgins in fc. [Proof: evidence/fourtyattack/fourtyattack_20260520_135202.png], (Rm: 2026-12-20) <-- removal reason: Final chance
 Moms Honda, (Added: Unknown Date), <-- reason: No reason provided., (Rm: 2026-12-21) <-- removal reason: cannot find reason why they were originally banned
 GoldScorpio, (Added: 2026-07-08), <-- reason: PM on, (Rm: 2026-12-23) <-- removal reason: Learned to turn private chat off
+1mikeoxlong5, (Added: 2026-02-28), <-- reason: attacking fc members during anti, (Rm: 2026-12-23) <-- removal reason: appealed in #ticket-3217 and was warned not to attack people he is unsure of (Whether they are in cc or not)
