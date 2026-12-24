@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-24T14:40:34.836506",
-  "total_entries": 9852,
+  "exported_at": "2026-12-24T17:15:37.897645",
+  "total_entries": 9853,
   "entries": [
     {
       "id": 2,
@@ -32820,6 +32820,21 @@
       "timestamp_added": "2026-08-07 19:36:57",
       "added_by": "412117490424872971",
       "reason": "hopping in and out of chat on world 320",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12645,
+      "username": "way found",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-24",
+      "timestamp_added": "2026-12-24 17:10:30",
+      "added_by": "1244046251012391053",
+      "reason": "alt of the way out/leak account",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
