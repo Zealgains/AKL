@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-24T17:15:37.897645",
-  "total_entries": 9853,
+  "exported_at": "2026-12-24T18:43:13.684791",
+  "total_entries": 9854,
   "entries": [
     {
       "id": 2,
@@ -30887,6 +30887,21 @@
       "timestamp_added": "2026-07-30 17:57:49",
       "added_by": "209956201377562624",
       "reason": "leaking to misfits",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12646,
+      "username": "Scrimp Ton",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-24",
+      "timestamp_added": "2026-12-24 18:38:05",
+      "added_by": "412117490424872971",
+      "reason": "Joining and leaving cc quickly while The Way Out following games",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
