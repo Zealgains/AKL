@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-23T18:55:40.024517",
-  "total_entries": 9851,
+  "exported_at": "2026-12-24T14:40:34.836506",
+  "total_entries": 9852,
   "entries": [
     {
       "id": 2,
@@ -5448,6 +5448,21 @@
       "removed_at": "2026-10-05 15:43:07",
       "removed_by": "412117490424872971",
       "status": "REMOVED"
+    },
+    {
+      "id": 12644,
+      "username": "W 320 ashen",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-24",
+      "timestamp_added": "2026-12-24 14:35:26",
+      "added_by": "1244046251012391053",
+      "reason": "Crashing with W 320",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
     },
     {
       "id": 12014,
