@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-24T18:43:13.684791",
-  "total_entries": 9854,
+  "exported_at": "2026-12-24T19:30:03.679015",
+  "total_entries": 9855,
   "entries": [
     {
       "id": 2,
@@ -1529,6 +1529,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "*hopped to crash taxi games*.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12647,
+      "username": "DunknDink",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-24",
+      "timestamp_added": "2026-12-24 19:24:55",
+      "added_by": "412117490424872971",
+      "reason": "attacking fc",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
@@ -102668,9 +102683,9 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
-      "removed_at": null,
-      "removed_by": null,
-      "status": "ACTIVE"
+      "removed_at": "2026-12-24 19:28:44",
+      "removed_by": "412117490424872971",
+      "status": "REMOVED"
     },
     {
       "id": 11532,
