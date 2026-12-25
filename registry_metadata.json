@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-25T04:23:09.212063",
-  "total_entries": 9856,
+  "exported_at": "2026-12-25T11:56:12.794756",
+  "total_entries": 9858,
   "entries": [
     {
       "id": 2,
@@ -2336,6 +2336,28 @@
       "status": "REMOVED"
     },
     {
+      "id": 12649,
+      "username": "hey im sry",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-25",
+      "timestamp_added": "2026-12-25 11:51:04",
+      "added_by": "265288179052052480",
+      "reason": "Attacking cc members",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/hey_im_sry/hey_im_sry_20261225_115204.png",
+          "uploaded_by": "265288179052052480",
+          "uploaded_at": "2026-12-25 11:52:06",
+          "filename": "hey_im_sry_20261225_115204.png"
+        }
+      ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
       "id": 83,
       "username": "hihowisitgoi",
       "category": "Attacking cc Members",
@@ -3178,6 +3200,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12650,
+      "username": "Kringle",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-25",
+      "timestamp_added": "2026-12-25 11:51:09",
+      "added_by": "265288179052052480",
+      "reason": "Attacking cc members",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/kringle/kringle_20261225_115146.png",
+          "uploaded_by": "265288179052052480",
+          "uploaded_at": "2026-12-25 11:51:48",
+          "filename": "kringle_20261225_115146.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
