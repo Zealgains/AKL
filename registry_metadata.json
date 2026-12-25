@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-25T18:55:57.509791",
-  "total_entries": 9862,
+  "exported_at": "2026-12-25T20:56:43.998882",
+  "total_entries": 9863,
   "entries": [
     {
       "id": 2,
@@ -8597,6 +8597,21 @@
       "timestamp_added": "2026-09-16 19:18:11",
       "added_by": "265288179052052480",
       "reason": "Fragging without calling",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12655,
+      "username": "NOPK4U",
+      "category": "Breaking General Rules",
+      "date_added": "2026-12-25",
+      "timestamp_added": "2026-12-25 20:51:36",
+      "added_by": "209956201377562624",
+      "reason": "Dipshit gold farmer - Running off to frag without calling, then attacking fc",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
