@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-25T11:56:12.794756",
-  "total_entries": 9858,
+  "exported_at": "2026-12-25T17:11:04.004591",
+  "total_entries": 9861,
   "entries": [
     {
       "id": 2,
@@ -26463,6 +26463,28 @@
       "status": "ACTIVE"
     },
     {
+      "id": 12651,
+      "username": "Give Whiskey",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-25",
+      "timestamp_added": "2026-12-25 17:05:56",
+      "added_by": "412117490424872971",
+      "reason": "Leak account for Alone NL",
+      "is_dupe": false,
+      "alt_of": "Alone NL",
+      "evidence": [
+        {
+          "path": "evidence/give_whiskey/give_whiskey_20261225_170556.png",
+          "uploaded_by": "412117490424872971",
+          "uploaded_at": "2026-12-25 17:05:56",
+          "filename": "give_whiskey_20261225_170556.png"
+        }
+      ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
       "id": 6923,
       "username": "glass idiot",
       "category": "Leak Accounts",
@@ -28083,6 +28105,21 @@
       "reason": "leak for hd0 hopped in world on f2p",
       "is_dupe": false,
       "alt_of": "hd0",
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12653,
+      "username": "Krak Enjoyer",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-25",
+      "timestamp_added": "2026-12-25 17:07:59",
+      "added_by": "412117490424872971",
+      "reason": "leak account for Alone NL - Check Discord video",
+      "is_dupe": false,
+      "alt_of": "Alone NL",
       "evidence": [],
       "removed_at": null,
       "removed_by": null,
@@ -31024,6 +31061,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12652,
+      "username": "SecondSale",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-25",
+      "timestamp_added": "2026-12-25 17:06:38",
+      "added_by": "412117490424872971",
+      "reason": "Leak account for Alone NL",
+      "is_dupe": false,
+      "alt_of": "Alone NL",
+      "evidence": [
+        {
+          "path": "evidence/secondsale/secondsale_20261225_170638.png",
+          "uploaded_by": "412117490424872971",
+          "uploaded_at": "2026-12-25 17:06:38",
+          "filename": "secondsale_20261225_170638.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
