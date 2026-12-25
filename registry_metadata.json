@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-24T19:36:34.580535",
-  "total_entries": 9855,
+  "exported_at": "2026-12-25T04:23:09.212063",
+  "total_entries": 9856,
   "entries": [
     {
       "id": 2,
@@ -323,6 +323,21 @@
       "removed_at": "2026-10-01 00:34:25",
       "removed_by": "412117490424872971",
       "status": "REMOVED"
+    },
+    {
+      "id": 12648,
+      "username": "404o",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-25",
+      "timestamp_added": "2026-12-25 04:18:01",
+      "added_by": "412117490424872971",
+      "reason": "Attacking cc members",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
     },
     {
       "id": 14,
