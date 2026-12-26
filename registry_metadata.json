@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-26T22:53:28.524035",
-  "total_entries": 9864,
+  "exported_at": "2026-12-26T23:59:17.548235",
+  "total_entries": 9865,
   "entries": [
     {
       "id": 2,
@@ -4955,6 +4955,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "No reason provided.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12657,
+      "username": "spookie v2",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-26",
+      "timestamp_added": "2026-12-26 23:54:09",
+      "added_by": "412117490424872971",
+      "reason": "crasher",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
