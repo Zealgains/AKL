@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-25T20:56:43.998882",
-  "total_entries": 9863,
+  "exported_at": "2026-12-26T21:11:56.992951",
+  "total_entries": 9864,
   "entries": [
     {
       "id": 2,
@@ -27678,6 +27678,21 @@
       "reason": "racist name and leak for fourtyattack",
       "is_dupe": false,
       "alt_of": "fourtyattack",
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12656,
+      "username": "JezuslsKing",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-26",
+      "timestamp_added": "2026-12-26 21:06:48",
+      "added_by": "209956201377562624",
+      "reason": "Leak for Zealgainss - attacking fc and following zealgainss likea fucking moron",
+      "is_dupe": false,
+      "alt_of": null,
       "evidence": [],
       "removed_at": null,
       "removed_by": null,
