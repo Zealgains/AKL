@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-27T05:58:30.135995",
+  "exported_at": "2026-12-27T11:02:13.817215",
   "total_entries": 9875,
   "entries": [
     {
@@ -24450,7 +24450,14 @@
       "reason": "leak account/dickhead",
       "is_dupe": false,
       "alt_of": null,
-      "evidence": [],
+      "evidence": [
+        {
+          "path": "evidence/bee_bite/bee_bite_20261227_105703.png",
+          "uploaded_by": "265288179052052480",
+          "uploaded_at": "2026-12-27 10:57:06",
+          "filename": "bee_bite_20261227_105703.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
