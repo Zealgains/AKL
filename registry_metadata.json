@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-28T15:07:37.798889",
-  "total_entries": 9899,
+  "exported_at": "2026-12-28T15:38:06.371542",
+  "total_entries": 9900,
   "entries": [
     {
       "id": 2,
@@ -6169,6 +6169,21 @@
           "filename": "40linedox_20261031_194548.png"
         }
       ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12692,
+      "username": "78 Iron 1663",
+      "category": "Bot or Gold Farmer",
+      "date_added": "2026-12-28",
+      "timestamp_added": "2026-12-28 15:32:58",
+      "added_by": "412117490424872971",
+      "reason": "running off and fragging without calling while kringle and losers from 320 are griefing",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
