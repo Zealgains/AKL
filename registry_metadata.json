@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-28T15:38:06.371542",
-  "total_entries": 9900,
+  "exported_at": "2026-12-29T15:07:25.406735",
+  "total_entries": 9901,
   "entries": [
     {
       "id": 2,
@@ -586,6 +586,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "griefer with femi",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12693,
+      "username": "Antarcticas",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-29",
+      "timestamp_added": "2026-12-29 15:02:17",
+      "added_by": "1244046251012391053",
+      "reason": "Attacking cc members",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
