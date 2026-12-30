@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-30T21:18:51.991025",
-  "total_entries": 9955,
+  "exported_at": "2026-12-30T22:47:54.032017",
+  "total_entries": 9956,
   "entries": [
     {
       "id": 2,
@@ -7168,6 +7168,21 @@
       "timestamp_added": "2026-07-31 18:00:14",
       "added_by": "412117490424872971",
       "reason": "gold farmer fragging without calling",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12748,
+      "username": "Roy Il Robin",
+      "category": "Bot or Gold Farmer",
+      "date_added": "2026-12-30",
+      "timestamp_added": "2026-12-30 22:42:45",
+      "added_by": "209956201377562624",
+      "reason": "Not responding even though he's getting camped in grave and joined fc again",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
