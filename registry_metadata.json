@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-29T15:07:25.406735",
-  "total_entries": 9901,
+  "exported_at": "2026-12-30T12:41:18.691135",
+  "total_entries": 9902,
   "entries": [
     {
       "id": 2,
@@ -32938,6 +32938,21 @@
       "timestamp_added": "2026-06-29 17:18:22",
       "added_by": "412117490424872971",
       "reason": "in Zezima cc while Honestly Nvm is crashing",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12694,
+      "username": "W 320 DJ",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-30",
+      "timestamp_added": "2026-12-30 12:36:10",
+      "added_by": "265288179052052480",
+      "reason": "Leak for w 320",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
