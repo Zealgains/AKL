@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-30T12:41:18.691135",
-  "total_entries": 9902,
+  "exported_at": "2026-12-30T14:47:47.460861",
+  "total_entries": 9904,
   "entries": [
     {
       "id": 2,
@@ -6219,6 +6219,21 @@
       "status": "ACTIVE"
     },
     {
+      "id": 12695,
+      "username": "ahmad sahb 1",
+      "category": "Bot or Gold Farmer",
+      "date_added": "2026-12-30",
+      "timestamp_added": "2026-12-30 14:42:39",
+      "added_by": "412117490424872971",
+      "reason": "Bot or gold farmer, no response with low stats",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
       "id": 237,
       "username": "Ali fighterr",
       "category": "Bot or Gold Farmer",
@@ -6443,6 +6458,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "Gold Farmer - Fragging without calling",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12696,
+      "username": "DOGAR00003",
+      "category": "Bot or Gold Farmer",
+      "date_added": "2026-12-30",
+      "timestamp_added": "2026-12-30 14:42:39",
+      "added_by": "412117490424872971",
+      "reason": "Bot or gold farmer, no response with low stats",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
