@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-31T00:48:48.661677",
-  "total_entries": 9956,
+  "exported_at": "2026-12-31T15:27:15.928753",
+  "total_entries": 9957,
   "entries": [
     {
       "id": 2,
@@ -4970,6 +4970,21 @@
       "timestamp_added": "2026-06-17 03:49:40",
       "added_by": null,
       "reason": "No reason provided.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12749,
+      "username": "spookie ego",
+      "category": "Attacking cc Members",
+      "date_added": "2026-12-31",
+      "timestamp_added": "2026-12-31 15:22:07",
+      "added_by": "265288179052052480",
+      "reason": "attacking cc members",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
