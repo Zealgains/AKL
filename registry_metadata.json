@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-31T18:06:00.234872",
-  "total_entries": 9958,
+  "exported_at": "2026-12-31T21:24:15.389601",
+  "total_entries": 9959,
   "entries": [
     {
       "id": 2,
@@ -26135,6 +26135,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12751,
+      "username": "False rng2",
+      "category": "Leak Accounts",
+      "date_added": "2026-12-31",
+      "timestamp_added": "2026-12-31 21:19:07",
+      "added_by": "209956201377562624",
+      "reason": "Leaking world in 320",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/false_rng2/false_rng2_20261231_211923.png",
+          "uploaded_by": "209956201377562624",
+          "uploaded_at": "2026-12-31 21:19:25",
+          "filename": "false_rng2_20261231_211923.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
