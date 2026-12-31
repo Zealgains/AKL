@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-31T15:27:15.928753",
-  "total_entries": 9957,
+  "exported_at": "2026-12-31T18:06:00.234872",
+  "total_entries": 9958,
   "entries": [
     {
       "id": 2,
@@ -102805,6 +102805,21 @@
       "timestamp_added": "2026-12-28 15:02:29",
       "added_by": "412117490424872971",
       "reason": "In The Crusader Clan",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12750,
+      "username": "Elvemage\u00a0III",
+      "category": "The Crusader Clan - davilex and wolfondleit",
+      "date_added": "2026-12-31",
+      "timestamp_added": "2026-12-31 18:00:52",
+      "added_by": "265288179052052480",
+      "reason": "Crusaders CC",
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
