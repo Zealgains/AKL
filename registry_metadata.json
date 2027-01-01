@@ -1,6 +1,6 @@
 {
-  "exported_at": "2027-01-01T15:05:11.280176",
-  "total_entries": 9960,
+  "exported_at": "2027-01-01T15:45:09.814241",
+  "total_entries": 9962,
   "entries": [
     {
       "id": 2,
@@ -400,6 +400,28 @@
           "uploaded_by": "265288179052052480",
           "uploaded_at": "2027-01-01 15:01:37",
           "filename": "97_j_20270101_150136.png"
+        }
+      ],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12753,
+      "username": "97j",
+      "category": "Attacking cc Members",
+      "date_added": "2027-01-01",
+      "timestamp_added": "2027-01-01 15:40:02",
+      "added_by": "265288179052052480",
+      "reason": "attack cc members",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/97j/97j_20270101_154125.png",
+          "uploaded_by": "265288179052052480",
+          "uploaded_at": "2027-01-01 15:41:27",
+          "filename": "97j_20270101_154125.png"
         }
       ],
       "removed_at": null,
@@ -4875,6 +4897,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12754,
+      "username": "SKIZAH",
+      "category": "Attacking cc Members",
+      "date_added": "2027-01-01",
+      "timestamp_added": "2027-01-01 15:41:43",
+      "added_by": "265288179052052480",
+      "reason": "attack cc members",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/skizah/skizah_20270101_154212.png",
+          "uploaded_by": "265288179052052480",
+          "uploaded_at": "2027-01-01 15:42:13",
+          "filename": "skizah_20270101_154212.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
