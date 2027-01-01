@@ -1,6 +1,6 @@
 {
-  "exported_at": "2027-01-01T15:45:09.814241",
-  "total_entries": 9962,
+  "exported_at": "2027-01-01T19:55:22.624587",
+  "total_entries": 9963,
   "entries": [
     {
       "id": 2,
@@ -15944,6 +15944,28 @@
       "is_dupe": false,
       "alt_of": null,
       "evidence": [],
+      "removed_at": null,
+      "removed_by": null,
+      "status": "ACTIVE"
+    },
+    {
+      "id": 12755,
+      "username": "wears pants",
+      "category": "Disrespecting Ranks",
+      "date_added": "2027-01-01",
+      "timestamp_added": "2027-01-01 19:50:14",
+      "added_by": "209956201377562624",
+      "reason": "Disrespectful little F, arguing constantly and bringing shit back up 30 mins later 2 times in a row after being told to stop.",
+      "is_dupe": false,
+      "alt_of": null,
+      "evidence": [
+        {
+          "path": "evidence/wears_pants/wears_pants_20270101_195014.png",
+          "uploaded_by": "209956201377562624",
+          "uploaded_at": "2027-01-01 19:50:14",
+          "filename": "wears_pants_20270101_195014.png"
+        }
+      ],
       "removed_at": null,
       "removed_by": null,
       "status": "ACTIVE"
